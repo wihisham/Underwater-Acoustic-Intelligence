@@ -1,0 +1,5 @@
+file_name,relative_path,sample_rate,channels,frames,duration_seconds,format,subtype
+22__19_07_13_adventure_maniobra.wav,samples\22__19_07_13_adventure_maniobra.wav,52734,1,2828835,53.6435,WAV,PCM_24
+6__10_07_13_marDeCangas_Entra.wav,samples\6__10_07_13_marDeCangas_Entra.wav,52734,1,15891937,301.3604,WAV,PCM_24
+79__23_07_13_H3_zodiac.wav,samples\79__23_07_13_H3_zodiac.wav,52734,1,5269916,99.9339,WAV,PCM_24
+82__27_09_13_H3_lluvia.wav,samples\82__27_09_13_H3_lluvia.wav,52734,1,6328320,120.0046,WAV,PCM_24
